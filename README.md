@@ -11,8 +11,6 @@ Soy **Gustavo Rodríguez**, desarrollador de software en Montevideo, Uruguay. Ha
 ### En qué ando
 
 - 🤖 **Agentes de IA desde cero:** el bucle, las tools y la memoria escritos a mano, sin frameworks → [leer el artículo](https://gustavguez.com/es/blog/agente-reuniones-desde-cero/)
-- 🔌 **Lo próximo:** sumarle MCPs a ese agente y contar qué cambia, qué se rompe y cuánto cuesta
-- 🎥 **Armando el canal de YouTube:** clases gratis, con el repositorio de cada episodio
 - 🅰️ **Angular MVD:** meetups y charlas de la comunidad de Angular en Uruguay
 
 ### Stack
