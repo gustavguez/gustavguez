@@ -24,4 +24,4 @@ Soy **Gustavo Rodríguez**, desarrollador de software en Montevideo, Uruguay. Ha
 
 ### Dónde encontrarme
 
-[gustavguez.com](https://gustavguez.com) · [LinkedIn](https://www.linkedin.com/in/gustavguez) · [X](https://x.com/gustavguez) · [Instagram](https://www.instagram.com/gustavguez) [Youtube](https://www.youtube.com/@gustavguez)
+[gustavguez.com](https://gustavguez.com) · [LinkedIn](https://www.linkedin.com/in/gustavguez) · [X](https://x.com/gustavguez) · [Instagram](https://www.instagram.com/gustavguez) . [Youtube](https://www.youtube.com/@gustavguez)
